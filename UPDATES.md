@@ -1,0 +1,20 @@
+# Updates & Registro de Desenvolvimento - Serraria Souza Pinto
+
+## [2026-08-07] - Inicialização da Landing Page B2B
+- **Estrutura Base**: Criada a página HTML5 semântica isolada com 5 seções principais de alta conversão.
+- **Design System**: Implementada a paleta oficial de cores sólidas da Serraria Souza Pinto (Concreto Verde `#425148`, Sálvia `#778D79`, Argila Real `#C07361`, Mousse de Pêssego `#EDBB96`, Lua do Norte `#F7F7DE`) sem uso de degradês.
+- **Ficha Técnica & Métricas**: Cadastradas as métricas oficiais (Até 5.200 pessoas em shows, 2.500 pessoas em mesas/corporativo, +5.000m² internos, 3.120m² externos, pé-direito de 8 metros com tratamento acústico e laudos aprovados).
+- **Mídia Kit**: Configurado o download direto da Apresentação Comercial em PDF (`assets/Apresentação Comercial Serraria0.pdf`).
+- **Formulário B2B & Salesforce**: Criada validação JS com modal de confirmação, gancho `sendToSalesforce()` preparado para integração por Webhook/API + disparo direto via WhatsApp Comercial / telefone (`(31) 2342-3300`).
+- **Otimização**: Carregamento ultra-rápido sem dependências externas pesadas (HTML/CSS/JS Vanilla puro).
+
+## [2026-08-10] - Blindagem de Segurança, Anti-Abuso & Refatoração
+- **Security Headers (`vercel.json`)**: Configurados cabeçalhos de segurança HTTP (`X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Content-Security-Policy`, `Referrer-Policy`) contra ataques de Clickjacking, XSS e MIME sniffing.
+- **Serverless Proxy Endpoint (`/api/submit-lead.js`)**: Criada rota segura backend na Vercel para receber leads do formulário, ocultando chaves de API/Webhooks do Salesforce e CRM em variáveis de ambiente.
+- **Módulo Encapsulado (IIFE)**: Encapsulado o `script.js` em uma IIFE fechada para evitar a contaminação ou sobrescrita do escopo global `window` por scripts maliciosos de extensões.
+- **Proteção Anti-Abuso Tripla**:
+  1. *Honeypot Multicamada*: Posicionamento fora da viewport (`left: -9999px`).
+  2. *Time-Trap*: Bloqueio de submissões em menos de 2.5s do carregamento.
+  3. *Rate Limiting Local*: Máximo de 3 tentativas por minuto por dispositivo.
+- **Sanitização de WhatsApp**: Filtro contra injeção de Markdown e caracteres de controle no link final do WhatsApp.
+- **Otimização UX**: Adicionados atributos de autofill padrão (`autocomplete="name"`, `organization`, `email`, `tel`).

@@ -1,0 +1,14 @@
+# === Excluir do Deploy Vercel ===
+*.ai
+*.psb
+*.eps
+*.psd
+*.indd
+*.zip
+*.rar
+desktop.ini
+Thumbs.db
+.DS_Store
+06. Junho/
+assets/LOGO_SERRARIA_FINALIZADA/AI/*.ai
+assets/LOGO_SERRARIA_FINALIZADA/JPG_RGB/

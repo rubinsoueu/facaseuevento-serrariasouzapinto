@@ -1,0 +1,19 @@
+# === Arquivos Pesados (Adobe/Design) ===
+*.ai
+*.psb
+*.eps
+*.psd
+*.indd
+
+# === Arquivos Compactados ===
+*.zip
+*.rar
+
+# === Sistema ===
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# === Pastas de Programação Visual Pesadas ===
+06. Junho/
+assets/LOGO_SERRARIA_FINALIZADA/AI/*.ai
