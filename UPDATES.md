@@ -19,7 +19,8 @@
 - **Sanitização de WhatsApp**: Filtro contra injeção de Markdown e caracteres de controle no link final do WhatsApp.
 - **Otimização UX**: Adicionados atributos de autofill padrão (`autocomplete="name"`, `organization`, `email`, `tel`).
 
-## [2026-08-11] - Rastreamento de Tráfego Pago & Google Tag Manager
+## [2026-08-11] - Rastreamento de Tráfego Pago & Telefone Oficial
+- **Telefone Comercial Oficial**: Atualizado o número oficial do comercial da Serraria Souza Pinto para `+55 31 97100-4956` (`(31) 97100-4956` / Ludmilla - SERRARIA CORP) no script de integração do WhatsApp e no rodapé da página.
 - **Instalação do GTM (`GTM-5KH8PGVR`)**: Adicionado o script oficial do Google Tag Manager no `<head>` e o `<noscript>` no `<body>` do `index.html`.
 - **Ajuste de CSP (`vercel.json`)**: Liberada a comunicação com `googletagmanager.com`, `google-analytics.com` e `doubleclick.net` na Content-Security-Policy para garantir métricas sem bloqueios do navegador.
 - **Instrumentação `dataLayer` (`script.js`)**:

@@ -189,7 +189,7 @@
       whatsappTestBtn.addEventListener('click', () => {
         if (!lastSubmittedData) return;
 
-        const phone = '5581999358196';
+        const phone = '5531971004956';
 
         let message = `Olá, meu nome é ${lastSubmittedData.nome}`;
         message += ` e represento a empresa ${lastSubmittedData.empresa}.`;
