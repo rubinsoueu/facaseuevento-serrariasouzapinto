@@ -18,3 +18,10 @@
   3. *Rate Limiting Local*: Máximo de 3 tentativas por minuto por dispositivo.
 - **Sanitização de WhatsApp**: Filtro contra injeção de Markdown e caracteres de controle no link final do WhatsApp.
 - **Otimização UX**: Adicionados atributos de autofill padrão (`autocomplete="name"`, `organization`, `email`, `tel`).
+
+## [2026-08-11] - Rastreamento de Tráfego Pago & Google Tag Manager
+- **Instalação do GTM (`GTM-5KH8PGVR`)**: Adicionado o script oficial do Google Tag Manager no `<head>` e o `<noscript>` no `<body>` do `index.html`.
+- **Ajuste de CSP (`vercel.json`)**: Liberada a comunicação com `googletagmanager.com`, `google-analytics.com` e `doubleclick.net` na Content-Security-Policy para garantir métricas sem bloqueios do navegador.
+- **Instrumentação `dataLayer` (`script.js`)**:
+  - Evento `lead_form_submitted` disparado no envio do formulário B2B.
+  - Evento `whatsapp_click` disparado na abertura do WhatsApp Comercial.

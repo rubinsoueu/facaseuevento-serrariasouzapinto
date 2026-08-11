@@ -147,6 +147,15 @@
 
         lastSubmittedData = formData;
 
+        // Dispara evento de conversão para o Google Tag Manager (GTM / GA4 / Ads)
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: 'lead_form_submitted',
+          form_name: 'Formulário B2B Serraria Souza Pinto',
+          tipo_evento: formData.tipoEvento,
+          publico_estimado: formData.publicoEstimado
+        });
+
         // Dispara envio seguro para a API proxy serverless (sem expor chaves)
         sendToProxyAPI(formData);
 
@@ -200,6 +209,14 @@
         message += `\n\nGostaria de receber a disponibilidade de agenda e condições comerciais. Obrigado!`;
 
         const encodedMessage = encodeURIComponent(message);
+
+        // Dispara evento de conversão de clique no WhatsApp para o GTM
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: 'whatsapp_click',
+          target: 'WhatsApp Comercial B2B'
+        });
+
         window.open(`https://wa.me/${phone}?text=${encodedMessage}`, '_blank', 'noopener,noreferrer');
       });
     }
