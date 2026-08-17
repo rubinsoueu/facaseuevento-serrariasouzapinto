@@ -26,3 +26,7 @@
 - **Instrumentação `dataLayer` (`script.js`)**:
   - Evento `lead_form_submitted` disparado no envio do formulário B2B.
   - Evento `whatsapp_click` disparado na abertura do WhatsApp Comercial.
+
+## [2026-08-17] - Refinamento da Ficha Técnica & Mobilidade
+- **Ícone de Detalhamento Técnico**: Substituído o ícone de pulso médico por um ícone profissional de Prancheta/Checklist de Especificações Técnicas (Opção A).
+- **Detalhamento de Transporte Público**: Atualizada a especificação para `Metrô Linha 1 (Laranja - Est. Central), Ônibus (Av. das Andradas, 615) & Apps`.
