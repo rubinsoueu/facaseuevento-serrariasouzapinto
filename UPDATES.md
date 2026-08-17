@@ -30,3 +30,5 @@
 ## [2026-08-17] - Refinamento da Ficha Técnica & Mobilidade
 - **Ícone de Detalhamento Técnico**: Substituído o ícone de pulso médico por um ícone profissional de Prancheta/Checklist de Especificações Técnicas (Opção A).
 - **Detalhamento de Transporte Público**: Atualizada a especificação para `Metrô Linha 1 (Laranja - Est. Central), Ônibus (Av. das Andradas, 615) & Apps`.
+- **Integração Oficial com Salesforce Marketing Cloud (DEManager Stack 12)**: Implementado formulário oculto direcionado a `<iframe>` invisível gravando os leads diretamente na Data Extension `Leads_Serraria_Souza_Pinto` (MID `534016476` / Stack 12 WebCollect).
+- **Ajuste de CSP (`vercel.json`)**: Liberada a comunicação com o endpoint `https://cl.s12.exct.net` no CSP do servidor Vercel.
