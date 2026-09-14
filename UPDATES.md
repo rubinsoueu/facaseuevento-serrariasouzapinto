@@ -1,5 +1,11 @@
 # Updates & Registro de Desenvolvimento - Serraria Souza Pinto
 
+## [2026-09-14] - Otimização Responsiva Mobile & Tablet (Solução 01 + Opção B)
+- **Header Mobile & Tablet**: Ocultado o botão secundário "Mídia Kit" no cabeçalho em telas `<= 992px`. Padronizado o botão principal "Fazer Meu Evento" em uma única linha sólida, com padding e tipografia calibrados, eliminando quebras de linha e sobreposição com o logo.
+- **Mídia Kit na Hero (Opção B)**: Ações do Hero organizadas verticalmente no mobile, com botão secundário de alta legibilidade, ícone de download e rolagem suave para a seção de ficha técnica e download do PDF comercial oficial.
+- **Prevenção de Corte no Safari iOS**: Espaçamentos verticais e margens da Hero calibrados para garantir que ambos os botões fiquem acima da dobra e livres da barra de navegação inferior do iPhone/Safari.
+- **Desktop 100% Intacto**: Todas as regras aplicadas estritamente em `@media` queries mobile/tablet.
+
 ## [2026-08-07] - Inicialização da Landing Page B2B
 - **Estrutura Base**: Criada a página HTML5 semântica isolada com 5 seções principais de alta conversão.
 - **Design System**: Implementada a paleta oficial de cores sólidas da Serraria Souza Pinto (Concreto Verde `#425148`, Sálvia `#778D79`, Argila Real `#C07361`, Mousse de Pêssego `#EDBB96`, Lua do Norte `#F7F7DE`) sem uso de degradês.

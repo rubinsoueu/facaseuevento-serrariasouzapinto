@@ -853,12 +853,19 @@ select.form-control {
     grid-template-columns: 1fr;
   }
 
-  .hero-title {
-    font-size: 2.25rem;
+  /* Header Tablet/Mobile: Oculta Mídia Kit e padroniza Fazer Meu Evento */
+  .nav-actions .btn-outline,
+  .nav-actions a[href="#midia-kit"] {
+    display: none !important;
   }
 
-  .hero {
-    padding: 4rem 1.5rem 3rem;
+  .nav-actions .btn-primary {
+    white-space: nowrap !important;
+    padding: 0.6rem 1.15rem !important;
+    font-size: 0.85rem !important;
+    font-weight: 700 !important;
+    flex-shrink: 0 !important;
+    letter-spacing: -0.2px;
   }
 
   .footer-grid {
@@ -872,13 +879,105 @@ select.form-control {
 
   .logo-mobile {
     display: block;
-    height: 55px;
+    height: 48px !important;
+    width: auto !important;
+    object-fit: contain;
+    flex-shrink: 0;
   }
 }
 
 @media (max-width: 768px) {
-  .nav-actions .btn-outline {
-    display: none;
+  .header {
+    padding: 0.65rem 1rem !important;
+  }
+
+  .header-container {
+    gap: 0.5rem !important;
+  }
+
+  .brand-wrapper {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
+  .nav-actions .btn-primary {
+    white-space: nowrap !important;
+    padding: 0.55rem 1rem !important;
+    font-size: 0.82rem !important;
+    font-weight: 700 !important;
+    flex-shrink: 0 !important;
+    letter-spacing: -0.2px;
+  }
+
+  .hero {
+    padding: 2.75rem 1.25rem 2.5rem !important;
+  }
+
+  .hero-badge-tag {
+    margin-bottom: 0.85rem !important;
+    font-size: 0.82rem !important;
+    padding: 0.3rem 0.85rem !important;
+  }
+
+  .hero-title {
+    font-size: 1.95rem !important;
+    line-height: 1.18 !important;
+    margin-bottom: 0.85rem !important;
+    letter-spacing: -0.5px;
+  }
+
+  .hero-description {
+    font-size: 0.98rem !important;
+    line-height: 1.55 !important;
+    margin-bottom: 1.4rem !important;
+  }
+
+  /* Opção B: Mídia Kit no Hero - Ações fluidas */
+  .hero-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 0.75rem !important;
+  }
+
+  .hero-actions .btn {
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+  }
+
+  .hero-actions .btn-primary {
+    padding: 0.88rem 1.5rem !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    box-shadow: 0 4px 14px rgba(192, 115, 97, 0.35);
+  }
+
+  .hero-actions .btn-secondary {
+    padding: 0.82rem 1.5rem !important;
+    font-size: 0.92rem !important;
+    font-weight: 700 !important;
+    background-color: rgba(247, 247, 222, 0.15) !important;
+    color: #FFFFFF !important;
+    border: 1.5px solid rgba(247, 247, 222, 0.45) !important;
+    backdrop-filter: blur(8px);
+    transition: all var(--transition-fast);
+  }
+
+  .hero-actions .btn-secondary:hover,
+  .hero-actions .btn-secondary:active {
+    background-color: rgba(247, 247, 222, 0.25) !important;
+    border-color: var(--color-mousse-pessego) !important;
+    color: var(--color-mousse-pessego) !important;
   }
 
   .hero-stat-highlight .number {
